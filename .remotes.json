@@ -1,0 +1,9 @@
+[
+  {
+    "package": "network",
+    "url": "https://github.com/statnet/network",
+    "via": ["networkLite"],
+    "branch": "master",
+    "from": "networkLite"
+  }
+]

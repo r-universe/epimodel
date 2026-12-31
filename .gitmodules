@@ -5,6 +5,11 @@
 [submodule "EpiModel"]
 	path = EpiModel
 	url = https://github.com/epimodel/epimodel
+[submodule "network"]
+	path = network
+	url = https://github.com/statnet/network
+	branch = master
+	registered = false
 [submodule "networkLite"]
 	path = networkLite
 	url = https://github.com/epimodel/networklite
